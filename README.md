@@ -21,21 +21,11 @@ AI와 협업할 때 반복되는 판단 및 작업 방법을 재사용 가능한
 
 개별 작업의 수정 범위, 승인 여부, 피드백 반영 요청은 해당 작업의 요구로 취급합니다. 독립적 판단은 공통 원칙으로, 반복 적용 가능한 방법은 Skill로 분리합니다. 질문의 개수보다 질문이 발견하는 판단 기준을 중시합니다.
 
-## 선택적 연동
+## 전문 Skill 활용
 
-아래 Skill은 해당 작업에서 기존 전문 방법을 재사용하기 위한 선택적 도구다. 설치하지 않아도 기본 Skill은 사용할 수 있다.
+특정 외부 Skill에 의존하지 않는다. 작업에 적합한 Skill이 이미 설치되어 있다면 활용하고, 필요한 역량이 부족한 경우에는 적합한 후보를 조사하여 사용자에게 추천한다. 사용자가 후보와 설치 범위를 승인한 후 설치한다. 전문 Skill이 없더라도 기본 절차로 수행할 수 있는 작업은 계속 진행한다.
 
-| 외부 Skill | 활용하는 Skill | 용도 |
-|---|---|---|
-| [grill-me / grilling](https://github.com/mattpocock/skills) | collaborative-design | 설계 질문과 의사결정 탐색 |
-| [mastery-of-mermaid](https://github.com/flatrick/agent-skills/tree/main/mastery-of-mermaid) | information-design | Mermaid 유형별 작성법, 예제, 문법 및 렌더링 검증 |
-
-필요한 경우 별도로 설치한다.
-
-```bash
-npx skills add mattpocock/skills --skill grill-me
-npx skills add flatrick/agent-skills --skill mastery-of-mermaid
-```
+구체적인 탐색·선정·설치 원칙은 [AGENTS.md](AGENTS.md)를 참고한다.
 
 ## 검증 상태
 
