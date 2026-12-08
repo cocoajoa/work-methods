@@ -9,7 +9,7 @@ AI와 협업할 때 반복되는 판단 및 작업 방법을 재사용 가능한
 | information-design | 정보 관계에 맞는 구조 및 표현 선택 |
 | evidence-driven-research | 원자료 검증과 근거 중심 종합 |
 | critical-review | 독립적 판단 및 전제·구조·실효성 검토 |
-| tacit-knowledge-interview | 질문과 반례를 통한 암묵지 발굴 |
+| collaborative-design | 대화를 통한 요구사항 구체화 및 협업 설계 |
 
 ## 설치
 
@@ -21,14 +21,21 @@ AI와 협업할 때 반복되는 판단 및 작업 방법을 재사용 가능한
 
 개별 작업의 수정 범위, 승인 여부, 피드백 반영 요청은 해당 작업의 요구로 취급합니다. 독립적 판단은 공통 원칙으로, 반복 적용 가능한 방법은 Skill로 분리합니다. 질문의 개수보다 질문이 발견하는 판단 기준을 중시합니다.
 
-## 참고할 공개 프로젝트
+## 선택적 연동
 
-- [Matt Pocock Skills](https://github.com/mattpocock/skills): 설계 인터뷰와 도메인 모델링
-- [GStack](https://github.com/garrytan/gstack): 문제 재정의 및 계획 검토
-- [Superpowers](https://github.com/obra/superpowers): 검증 중심 작업 흐름
-- [Humanizer](https://github.com/blader/humanizer): 문체 검토
+아래 Skill은 해당 작업에서 기존 전문 방법을 재사용하기 위한 선택적 도구다. 설치하지 않아도 기본 Skill은 사용할 수 있다.
 
-이 저장소는 위 프로젝트의 코드를 복제하거나 번들링하지 않습니다. 각 프로젝트의 설치 및 라이선스는 원본에서 확인하세요. 이미 Grill Me를 사용한다면 일반 설계 인터뷰는 기존 Skill을 활용하고, 암묵지 발굴이 목적일 때 tacit-knowledge-interview를 활용하세요.
+| 외부 Skill | 활용하는 Skill | 용도 |
+|---|---|---|
+| [grill-me / grilling](https://github.com/mattpocock/skills) | collaborative-design | 설계 질문과 의사결정 탐색 |
+| [mastery-of-mermaid](https://github.com/flatrick/agent-skills/tree/main/mastery-of-mermaid) | information-design | Mermaid 유형별 작성법, 예제, 문법 및 렌더링 검증 |
+
+필요한 경우 별도로 설치한다.
+
+```bash
+npx skills add mattpocock/skills --skill grill-me
+npx skills add flatrick/agent-skills --skill mastery-of-mermaid
+```
 
 ## 검증 상태
 
